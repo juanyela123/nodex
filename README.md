@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-icon.svg" alt="Logo de NODEX" width="240">
+  <img src="logo-icon.svg" alt="Logo de NODEX" width="120">
 </p>
 
 
